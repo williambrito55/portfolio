@@ -17,15 +17,23 @@
   </head>
   <body class="bg-gray-950">
     <header
-      class="flex h-1/4 justify-between rounded-2xl border-b border-gray-400/20 p-4 shadow-lg"
+      class="flex justify-between border-b border-gray-400/20 shadow-lg p-4 md:pr-8 pl-8"
     >
       <p class="font-mono font-bold text-white">[William.dev]</p>
       <button
         data-lucide="menu"
         id="btn-open"
-        class="flex items-center text-white"
+        class="flex items-center text-white md:hidden"
       ></button>
+      <nav class="hidden w-1/4 md:block">
+        <ul class="flex justify-between">
+          <li><a href="#projetos" class="text-gray-400">Projeto</a></li>
+          <li><a href="#stacks" class="text-gray-400">Stacks</a></li>
+          <li><a href="#contato" class="text-gray-400">Contato</a></li>
+        </ul>
+      </nav>
     </header>
+
     <script src="./node_modules/lucide/dist/umd/lucide.min.js"></script>
     <script type="module" src="src/main.js"></script>
   </body>
