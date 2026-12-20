@@ -1,7 +1,6 @@
-import { ArrowUpRight, Clipboard, createIcons, icons } from 'lucide';
+import { createIcon, icons } from 'lucide';
 
-import { createIcons, Menu, ArrowRight, Search,  ArrowUpRight, 
-    Clipboard } from 'lucide';
+import { createIcons, Menu, ArrowRight, Search,  ArrowUpRight, Clipboard, Command, LetterK } from 'lucide';
 
 createIcons({
   icons: {
@@ -10,7 +9,8 @@ createIcons({
     Search, 
     ArrowUpRight, 
     Clipboard, 
-    chmod
+    Command, 
+    LetterK
   }
 });
 
