@@ -1,2 +1,4 @@
-lucide.createIcons();
+import { createIcons, icons } from "../node_modules/lucide/dist/esm/lucide.mjs";
+
+createIcons({ icons });
 
