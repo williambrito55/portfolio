@@ -20,11 +20,16 @@
       class="flex justify-between border-b border-gray-400/20 p-4 pl-8 shadow-lg md:pr-8"
     >
       <p class="font-mono font-bold text-white">[William.dev]</p>
-      <button
-        data-lucide="menu"
-        id="btn-open"
-        class="flex items-center text-white md:hidden"
-      ></button>
+     <div class="relative">
+       <button
+         data-lucide="menu"
+         class="btn-open flex items-center text-white md:hidden"
+       ></button>
+       <button
+         data-lucide="x"
+         class="btn-close hidden absolute top-[5%] items-center text-white md:hidden"
+       ></button>
+     </div>
       <nav class="hidden w-1/4 md:block">
         <ul class="flex justify-between">
           <li><a href="#projetos" class="text-gray-400">Projeto</a></li>
@@ -38,5 +43,3 @@
     <script src="https://unpkg.com/lucide@latest"></script>
   </body>
 </html>
-
-
