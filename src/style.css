@@ -1,2 +1,106 @@
 @import "tailwindcss";
 
+@theme {
+  --primary: #a9b4db;
+  --title: #ffffff;
+}
+
+
+@utility nav {
+  display: none;
+  margin: 5rem 0 0 8rem;
+  width: 70%;
+
+  @media screen and (min-width: 48rem) {
+    display: flex;
+    width: 70%;
+    margin: 0;
+    height: 50px;
+    justify-content: end;
+  }
+
+  .open {
+    display: block;
+  }
+
+  .list {
+    display: flex;
+    gap: 1rem;
+    width: 17rem;
+    flex-direction: column;
+
+    @media screen and (min-width: 48rem) {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+
+      p {
+        display: none;
+      }
+    }
+
+    li {
+      padding: 10px;
+
+      .link {
+        font-weight: 700;
+        transition: 0.5s;
+
+        &:hover {
+          color: var(--primary);
+          transition: 0.5s;
+        }
+      }
+    }
+  }
+
+  .sublist {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    li {
+      transition: 0.3s;
+      padding: 15px;
+
+      &:hover {
+        transform: translateY(-4px);
+        transition: 0.3s;
+      }
+    }
+
+    @media screen and (min-width: 49rem) {
+    }
+  }
+}
+
+/* Componentes */
+
+@utility btn {
+  position: absolute;
+  top: 2%;
+  right: 3%;
+  align-items: center;
+  color: white;
+  transition: 0.5s;
+
+  @media screen and (min-width: 48rem) {
+    display: none;
+  }
+}
+
+/* Estados */
+
+@utility desativado {
+  display: none;
+}
+
+@utility ativado {
+  display: block;
+
+  @media screen and (min-width: 48rem) {
+    display: none;
+  }
+}
